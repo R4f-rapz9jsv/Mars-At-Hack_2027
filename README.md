@@ -7,4 +7,3 @@ Repo for Mars@Hack 2027 for IUT of Tours<br><br>
     -「€mpty 」<br>
         -「€mpty 」<br>
             -「€mpty 」<br>
-                -「€mpty 」<br> 
